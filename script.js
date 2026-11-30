@@ -171,7 +171,7 @@ const MENU = {
           [
             "Água sem gás", 
             "Garrafa de 500 ml",
-            "Assets/Bebidas/Agua_sem_gas.webpg",
+            "Assets/Bebidas/Agua_sem_gas.webp",
           ],
           [
             "Água com gás", 
